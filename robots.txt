@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /server.py
+Disallow: /portfolio.db
+Disallow: /portfolio-auth.json
+
+Sitemap: https://onkartalekar23.github.io/My-Profile-Website/sitemap.xml
