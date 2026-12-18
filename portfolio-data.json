@@ -19,52 +19,195 @@
     "bioParagraph3": "I enjoy turning ideas into real-world digital solutions and focus on user-friendly design, performance, and mobile responsiveness. My goal is to grow as a skilled developer, contribute to impactful projects, and build intelligent solutions that solve real problems."
   },
   "aboutTags": [
-    { "id": "at1", "name": "Python Developer" },
-    { "id": "at2", "name": "AI & Data Science Student" },
-    { "id": "at3", "name": "Frontend Specialist" },
-    { "id": "at4", "name": "Data Analytics" },
-    { "id": "at5", "name": "Creative Problem Solver" }
+    {
+      "id": "at1",
+      "name": "Python Developer"
+    },
+    {
+      "id": "at2",
+      "name": "AI & Data Science Student"
+    },
+    {
+      "id": "at3",
+      "name": "Frontend Specialist"
+    },
+    {
+      "id": "at4",
+      "name": "Data Analytics"
+    },
+    {
+      "id": "at5",
+      "name": "Creative Problem Solver"
+    }
   ],
   "education": [
-    { "id": "e1", "degree": "B.E. in Artificial Intelligence and Data Science", "duration": "2022–2025" },
-    { "id": "e2", "degree": "Diploma in Computer Engineering", "duration": "2022–2025" },
-    { "id": "e3", "degree": "Secondary School Certificate (SSC)", "duration": "2021–2022" }
+    {
+      "id": "e1",
+      "degree": "B.E. in Artificial Intelligence and Data Science",
+      "duration": "2022–2025"
+    },
+    {
+      "id": "e2",
+      "degree": "Diploma in Computer Engineering",
+      "duration": "2022–2025"
+    },
+    {
+      "id": "e3",
+      "degree": "Secondary School Certificate (SSC)",
+      "duration": "2021–2022"
+    }
   ],
   "techStack": [
-    { "id": "ts1", "category": "Programming Languages", "name": "Python", "proficiency": 75 },
-    { "id": "ts2", "category": "Programming Languages", "name": "C", "proficiency": 85 },
-    { "id": "ts3", "category": "Programming Languages", "name": "C++", "proficiency": 80 },
-    { "id": "ts4", "category": "Programming Languages", "name": "JavaScript", "proficiency": 65 },
-    { "id": "ts5", "category": "Programming Languages", "name": "SQL", "proficiency": 40 },
-    { "id": "ts6", "category": "Data & Visualization", "name": "NumPy", "proficiency": 75 },
-    { "id": "ts7", "category": "Data & Visualization", "name": "Pandas", "proficiency": 65 },
-    { "id": "ts8", "category": "Data & Visualization", "name": "Power BI", "proficiency": 40 },
-    { "id": "ts9", "category": "Data & Visualization", "name": "Matplotlib", "proficiency": 45 },
-    { "id": "ts10", "category": "Tools & Ecosystem", "name": "VS Code", "proficiency": 90 },
-    { "id": "ts11", "category": "Tools & Ecosystem", "name": "GitHub & Git", "proficiency": 70 },
-    { "id": "ts12", "category": "Tools & Ecosystem", "name": "Linux", "proficiency": 60 },
-    { "id": "ts13", "category": "Tools & Ecosystem", "name": "Anaconda", "proficiency": 60 }
+    {
+      "id": "ts1",
+      "category": "Programming Languages",
+      "name": "Python",
+      "proficiency": 75
+    },
+    {
+      "id": "ts2",
+      "category": "Programming Languages",
+      "name": "C",
+      "proficiency": 85
+    },
+    {
+      "id": "ts3",
+      "category": "Programming Languages",
+      "name": "C++",
+      "proficiency": 80
+    },
+    {
+      "id": "ts4",
+      "category": "Programming Languages",
+      "name": "JavaScript",
+      "proficiency": 65
+    },
+    {
+      "id": "ts5",
+      "category": "Programming Languages",
+      "name": "SQL",
+      "proficiency": 40
+    },
+    {
+      "id": "ts6",
+      "category": "Data & Visualization",
+      "name": "NumPy",
+      "proficiency": 75
+    },
+    {
+      "id": "ts7",
+      "category": "Data & Visualization",
+      "name": "Pandas",
+      "proficiency": 65
+    },
+    {
+      "id": "ts8",
+      "category": "Data & Visualization",
+      "name": "Power BI",
+      "proficiency": 40
+    },
+    {
+      "id": "ts9",
+      "category": "Data & Visualization",
+      "name": "Matplotlib",
+      "proficiency": 45
+    },
+    {
+      "id": "ts10",
+      "category": "Tools & Ecosystem",
+      "name": "VS Code",
+      "proficiency": 90
+    },
+    {
+      "id": "ts11",
+      "category": "Tools & Ecosystem",
+      "name": "GitHub & Git",
+      "proficiency": 70
+    },
+    {
+      "id": "ts12",
+      "category": "Tools & Ecosystem",
+      "name": "Linux",
+      "proficiency": 60
+    },
+    {
+      "id": "ts13",
+      "category": "Tools & Ecosystem",
+      "name": "Anaconda",
+      "proficiency": 60
+    }
   ],
   "keyProjectsShowcase": [
-    { "id": "kp1", "title": "Drug Recommendation System & Government Scheme Assistant" },
-    { "id": "kp2", "title": "Interactive Personal AI Portfolio Website" },
-    { "id": "kp3", "title": "Online Resume Creator Generator" },
-    { "id": "kp4", "title": "Tours & Travels Booking Platform" },
-    { "id": "kp5", "title": "CS Cake Shop E-commerce Interface" }
+    {
+      "id": "kp1",
+      "title": "Drug Recommendation System & Government Scheme Assistant"
+    },
+    {
+      "id": "kp2",
+      "title": "Interactive Personal AI Portfolio Website"
+    },
+    {
+      "id": "kp3",
+      "title": "Online Resume Creator Generator"
+    },
+    {
+      "id": "kp4",
+      "title": "Tours & Travels Booking Platform"
+    },
+    {
+      "id": "kp5",
+      "title": "CS Cake Shop E-commerce Interface"
+    }
   ],
   "coreSkillsShowcase": [
-    { "id": "cs1", "name": "HTML5" },
-    { "id": "cs2", "name": "CSS3" },
-    { "id": "cs3", "name": "JavaScript" },
-    { "id": "cs4", "name": "React" },
-    { "id": "cs5", "name": "Python" },
-    { "id": "cs6", "name": "Java" },
-    { "id": "cs7", "name": "C" },
-    { "id": "cs8", "name": "C++" },
-    { "id": "cs9", "name": "PyTorch" },
-    { "id": "cs10", "name": "Django" },
-    { "id": "cs11", "name": "MySQL" },
-    { "id": "cs12", "name": "VB.Net" }
+    {
+      "id": "cs1",
+      "name": "HTML5"
+    },
+    {
+      "id": "cs2",
+      "name": "CSS3"
+    },
+    {
+      "id": "cs3",
+      "name": "JavaScript"
+    },
+    {
+      "id": "cs4",
+      "name": "React"
+    },
+    {
+      "id": "cs5",
+      "name": "Python"
+    },
+    {
+      "id": "cs6",
+      "name": "Java"
+    },
+    {
+      "id": "cs7",
+      "name": "C"
+    },
+    {
+      "id": "cs8",
+      "name": "C++"
+    },
+    {
+      "id": "cs9",
+      "name": "PyTorch"
+    },
+    {
+      "id": "cs10",
+      "name": "Django"
+    },
+    {
+      "id": "cs11",
+      "name": "MySQL"
+    },
+    {
+      "id": "cs12",
+      "name": "VB.Net"
+    }
   ],
   "projects": [
     {
@@ -72,7 +215,11 @@
       "title": "Drug Recommendation & Govt Assistant",
       "description": "Machine Learning powered health platform predicting diseases, recommending medications, and suggesting relevant government healthcare schemes.",
       "image": "medicare.png",
-      "tags": ["Python", "Machine Learning", "Healthcare Tech"],
+      "tags": [
+        "Python",
+        "Machine Learning",
+        "Healthcare Tech"
+      ],
       "demoLink": "https://onkartalekar23.github.io/Mediconnect/"
     },
     {
@@ -80,7 +227,11 @@
       "title": "Interactive AI Portfolio Website",
       "description": "A luxury responsive portfolio built with modern dark glassmorphism, dynamic animations, interactive studio, and lightbox previews.",
       "image": "webprofile.png",
-      "tags": ["HTML5", "CSS Glassmorphism", "JavaScript"],
+      "tags": [
+        "HTML5",
+        "CSS Glassmorphism",
+        "JavaScript"
+      ],
       "demoLink": "https://onkartalekar0.github.io/Profile-Website/"
     },
     {
@@ -88,29 +239,97 @@
       "title": "Resume Creator Web App",
       "description": "An online resume generator enabling users to construct, format, and download professional resumes effortlessly.",
       "image": "resumeweb.png",
-      "tags": ["JavaScript", "HTML/CSS", "Generator"],
+      "tags": [
+        "JavaScript",
+        "HTML/CSS",
+        "Generator"
+      ],
       "demoLink": "https://onkartalekar23.github.io/Resume-Creater-Website/"
     }
   ],
   "projectGallery": [
-    { "id": "pg1", "title": "Cake Shop Project", "image": "cake.jpeg" },
-    { "id": "pg2", "title": "Gov Schemes Project", "image": "gov.png" },
-    { "id": "pg3", "title": "Tours & Travels Project", "image": "flower.jpeg" },
-    { "id": "pg4", "title": "Drug Analytics UI", "image": "drug.png" }
+    {
+      "id": "pg1",
+      "title": "Cake Shop Project",
+      "image": "cake.jpeg"
+    },
+    {
+      "id": "pg2",
+      "title": "Gov Schemes Project",
+      "image": "gov.png"
+    },
+    {
+      "id": "pg3",
+      "title": "Tours & Travels Project",
+      "image": "flower.jpeg"
+    },
+    {
+      "id": "pg4",
+      "title": "Drug Analytics UI",
+      "image": "drug.png"
+    }
   ],
   "skills": [
-    { "id": "s1", "name": "HTML5", "icon": "html.png" },
-    { "id": "s2", "name": "CSS3", "icon": "css.png" },
-    { "id": "s3", "name": "JavaScript", "icon": "js.png" },
-    { "id": "s4", "name": "React", "icon": "react.png" },
-    { "id": "s5", "name": "Python", "icon": "python.png" },
-    { "id": "s6", "name": "Java", "icon": "java.png" },
-    { "id": "s7", "name": "C", "icon": "c.png" },
-    { "id": "s8", "name": "C++", "icon": "c++.png" },
-    { "id": "s9", "name": "PyTorch", "icon": "pytorch.png" },
-    { "id": "s10", "name": "Django", "icon": "Django.png" },
-    { "id": "s11", "name": "MySQL", "icon": "mysql.png" },
-    { "id": "s12", "name": "VB.Net", "icon": "vb.png" }
+    {
+      "id": "s1",
+      "name": "HTML5",
+      "icon": "html.png"
+    },
+    {
+      "id": "s2",
+      "name": "CSS3",
+      "icon": "css.png"
+    },
+    {
+      "id": "s3",
+      "name": "JavaScript",
+      "icon": "js.png"
+    },
+    {
+      "id": "s4",
+      "name": "React",
+      "icon": "react.png"
+    },
+    {
+      "id": "s5",
+      "name": "Python",
+      "icon": "python.png"
+    },
+    {
+      "id": "s6",
+      "name": "Java",
+      "icon": "java.png"
+    },
+    {
+      "id": "s7",
+      "name": "C",
+      "icon": "c.png"
+    },
+    {
+      "id": "s8",
+      "name": "C++",
+      "icon": "c++.png"
+    },
+    {
+      "id": "s9",
+      "name": "PyTorch",
+      "icon": "pytorch.png"
+    },
+    {
+      "id": "s10",
+      "name": "Django",
+      "icon": "Django.png"
+    },
+    {
+      "id": "s11",
+      "name": "MySQL",
+      "icon": "mysql.png"
+    },
+    {
+      "id": "s12",
+      "name": "VB.Net",
+      "icon": "vb.png"
+    }
   ],
   "certifications": [
     {
@@ -209,5 +428,5 @@
       ]
     }
   ],
-  "_lastUpdated": "2026-12-18T10:45:00.000Z"
+  "_lastUpdated": "2026-12-18T10:56:26.837Z"
 }
